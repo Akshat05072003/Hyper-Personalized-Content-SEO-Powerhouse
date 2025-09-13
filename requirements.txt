@@ -1,0 +1,40 @@
+# === Core AI orchestration ===
+crewai
+crewai-tools
+
+# === LLM integrations ===
+langchain
+langchain-community
+langchain-google-genai
+langchain-openai
+
+# === Environment management ===
+python-dotenv
+
+# === Web browsing & scraping ===
+playwright
+browser-use
+beautifulsoup4
+selenium
+
+# === Data & utilities ===
+PyYAML
+pandas
+requests
+numpy
+
+# === SEO and Analytics ===
+pytrends
+tweepy
+
+# === Content Processing ===
+markdown
+pillow
+
+# === Formatting & output ===
+rich
+tqdm
+colorama
+
+# === Social Media APIs ===
+schedule

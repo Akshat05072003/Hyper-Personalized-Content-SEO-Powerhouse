@@ -1,0 +1,95 @@
+trend_analysis_task:
+  description: >
+    Conduct comprehensive trend analysis for {topic} targeting {target_audience}.
+    
+    Research Requirements:
+    - Analyze Google Trends data for {topic} and related keywords
+    - Identify trending subtopics and content angles
+    - Research competitor content gaps and opportunities
+    - Analyze social media conversations and engagement patterns
+    - Identify seasonal trends and content timing opportunities
+    - Find unique angles that haven't been oversaturated
+    
+    Save results to 'output/analytics/01_trend_analysis.md'
+  expected_output: >
+    A comprehensive trend analysis report including:
+    - Top 10 trending keywords and topics related to {topic}
+    - Content gap analysis with specific opportunities
+    - Competitor landscape overview
+    - Recommended content angles and approaches
+    - Optimal publishing timing and frequency
+    - Social media trend insights
+  agent: trend_analyst_agent
+
+seo_strategy_task:
+  description: >
+    Develop a comprehensive SEO strategy for {topic} content targeting {keywords}.
+    
+    Strategy Requirements:
+    - Primary keyword research and analysis: {keywords}
+    - Long-tail keyword opportunities identification
+    - Competitor keyword analysis and gaps
+    - Search intent analysis for target keywords
+    - Content optimization recommendations
+    - Internal linking strategy suggestions
+    - Meta description and title tag recommendations
+    
+    Save results to 'output/seo/02_seo_strategy.md'
+  expected_output: >
+    A detailed SEO strategy document containing:
+    - Primary and secondary keyword lists with search volumes
+    - Competitor analysis and keyword gaps
+    - Search intent mapping for each keyword
+    - Content optimization guidelines
+    - Recommended title tags and meta descriptions
+    - Internal linking opportunities and strategy
+    - Technical SEO recommendations
+  agent: seo_strategist_agent
+
+research_task:
+  description: >
+    Conduct deep research on {topic} for {target_audience} to create authoritative {content_type}.
+    
+    Research Requirements:
+    - Find credible sources, statistics, and data points
+    - Identify expert quotes and thought leadership insights
+    - Research case studies and real-world examples
+    - Gather recent news and developments
+    - Find unique angles and fresh perspectives
+    - Compile actionable tips and best practices
+    - Verify all facts and cite sources properly
+    
+    Save results to 'output/research/03_research_report.md'
+  expected_output: >
+    A comprehensive research report including:
+    - Key statistics and data points with sources
+    - Expert quotes and industry insights
+    - Case studies and real-world examples
+    - Recent developments and news
+    - Actionable tips and best practices
+    - Properly cited sources and references
+    - Unique angles and fresh perspectives
+  agent: lead_researcher_agent
+
+content_outline_task:
+  description: >
+    Create a detailed content outline for {content_type} about {topic} using the research findings.
+    
+    Outline Requirements:
+    - Create engaging headline and subheadlines
+    - Structure content for {content_length} format
+    - Include compelling introduction hook
+    - Organize main points in logical flow
+    - Add supporting details and examples
+    - Include call-to-action opportunities
+    - Consider {brand_voice} tone throughout
+    - Optimize structure for {target_audience}
+    
+    Save results to 'output/content/04_content_outline.md'
+  expected_output: >
+    A detailed content outline featuring:
+    - Compelling main headline and subheadlines
+    - Engaging introduction with hook
+    - Logical content structure with main points
+    - Supporting details and examples for each section
+    

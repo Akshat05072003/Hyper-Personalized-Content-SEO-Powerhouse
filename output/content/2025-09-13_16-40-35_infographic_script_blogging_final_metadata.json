@@ -1,0 +1,22 @@
+{
+  "topic": "Blogging",
+  "content_type": "infographic_script",
+  "target_audience": "Students",
+  "keywords": "food, music, culture, bengal",
+  "brand_voice": "friendly",
+  "content_length": "long",
+  "publication_date": "2025-09-14",
+  "publication_date_formatted": "September 14, 2025",
+  "creation_timestamp": "2025-09-13_16-40-35",
+  "output_file": "output\\content\\2025-09-13_16-40-35_infographic_script_blogging_final.md",
+  "generation_timestamp": "2025-09-13T16:41:56.135205",
+  "readability": {
+    "score": 90,
+    "level": "easy",
+    "avg_words_per_sentence": 12.0,
+    "word_count": 622,
+    "sentence_count": 52
+  },
+  "word_count": 622,
+  "estimated_read_time": 3
+}
